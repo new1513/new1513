@@ -2,7 +2,8 @@
 
 I design and 3D-print parts for robotic arms, train machine learning models on sensor data and build tools to automate my home lab.
 
-**Seeking a summer 2027 internship** in robotics, applied AI or software engineering.
+**Seeking a summer 2027 internship** in robotics, applied AI or software engineering.  
+[chanin1513@gmail.com](mailto:chanin1513@gmail.com)
 
 ## Selected projects
 
